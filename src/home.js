@@ -55,10 +55,10 @@ function Home() {
         <img src="https://upload.wikimedia.org/wikipedia/commons/f/fb/Omega_Logo.svg" alt="Omega" id='logo' />
         <input id="searchBox" type="text" placeholder="Search watches here" />
         <nav className="nav-links">
-          <a href="">Home</a>
-          <a href="#watches">Watches</a>
-          <a href="#gifts">Gifts</a>
-          <a href="#accessories">Accessories</a>
+            <a href="/">Home</a>
+            <a href="#watches">Watches</a>
+            <a href="#gifts">Gifts</a>
+            <a href="#accessories">Accessories</a>
         </nav>
       </header>
 
