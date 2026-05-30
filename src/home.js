@@ -192,11 +192,11 @@ function Home() {
             <img src="https://upload.wikimedia.org/wikipedia/commons/f/fb/Omega_Logo.svg" alt="Omega" className="footer-logo" />
             <p className="footer-tagline">Timeless Excellence Since 1848</p>
             <div className="social-links">
-              <a href="#" className="social-icon">📘</a>
-              <a href="#" className="social-icon">📷</a>
-              <a href="#" className="social-icon">▶️</a>
-              <a href="#" className="social-icon">🐦</a>
-              <a href="#" className="social-icon">🔗</a>
+              <a href="/" className="social-icon">📘</a>
+              <a href="/" className="social-icon">📷</a>
+              <a href="/" className="social-icon">▶️</a>
+              <a href="/" className="social-icon">🐦</a>
+              <a href="/" className="social-icon">🔗</a>
             </div>
           </div>
 
